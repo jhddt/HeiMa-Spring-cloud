@@ -1,9 +1,8 @@
-package com.itheima.mp.domain.service.impl;
+package com.itheima.mp.service.impl;
 
-import com.baomidou.mybatisplus.extension.conditions.query.LambdaQueryChainWrapper;
 import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
 import com.itheima.mp.domain.po.User;
-import com.itheima.mp.domain.service.IUserService;
+import com.itheima.mp.service.IUserService;
 import com.itheima.mp.mapper.UserMapper;
 import org.springframework.stereotype.Service;
 

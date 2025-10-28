@@ -1,4 +1,4 @@
-package com.itheima.mp.domain.service;
+package com.itheima.mp.service;
 
 import com.baomidou.mybatisplus.extension.service.IService;
 import com.itheima.mp.domain.po.User;

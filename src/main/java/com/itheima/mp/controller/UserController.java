@@ -1,10 +1,10 @@
-package com.itheima.mp.domain.controller;
+package com.itheima.mp.controller;
 
 import cn.hutool.core.bean.BeanUtil;
 import com.itheima.mp.domain.dto.UserFormDTO;
 import com.itheima.mp.domain.po.User;
 import com.itheima.mp.domain.query.UserQuery;
-import com.itheima.mp.domain.service.IUserService;
+import com.itheima.mp.service.IUserService;
 import com.itheima.mp.domain.vo.UserVO;
 import io.swagger.annotations.Api;
 import io.swagger.annotations.ApiOperation;
